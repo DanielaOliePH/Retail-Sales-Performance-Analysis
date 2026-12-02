@@ -60,3 +60,20 @@ This project demonstrates how Excel, PostgreSQL and Power BI can be used togethe
 
 Project Type: Retail / Business Data Analytics
 Project Level: Beginner Portfolio Project
+## Project Dashboard Screenshots
+
+### 1. Excel KPI Dashboard
+
+![Excel KPI Dashboard 1](<Excel KPI Dashboard 1.png>)
+
+![Excel KPI Dashboard 2](<Excel KPI Dashboard 2.jpeg>)
+
+### 2. Power BI Sales Performance Dashboard
+
+![Power BI Sales Performance 1](<Power BI sales performance 1.jpeg>)
+
+![Power BI Sales Performance 2](<Power BI sales performance 2.jpeg>)
+
+### 3. Power BI Executive Insights and Recommendations
+
+![Power BI Executive Insights and Recommendations](<Power BI Executive & insights & recommendation.jpeg>)
